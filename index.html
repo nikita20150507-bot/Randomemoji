@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Random emoji</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!-- MENU (Rabbit Hole) -->
+<section id="menuView" class="view active">
+  <h1 class="brand">Emoji Madness</h1>
+  <div class="menu-grid">
+    <button class="menu-card" data-level="elementary">
+      <div class="title">Elementary</div>
+      <div class="subtitle">3×3 Grid • Kid-friendly emojis</div>
+    </button>
+    <button class="menu-card" data-level="intermediate">
+      <div class="title">Intermediate</div>
+      <div class="subtitle">5×5 Grid • Wider emoji set</div>
+    </button>
+  </div>
+</section>
+
+<!-- GAME -->
+<section id="gameView" class="view">
+  <header class="game-top">
+    <div class="left">
+      <button id="backBtn" class="ghost">← Back</button>
+      <div class="level-badge" id="levelBadge">Level: Elementary</div>
+    </div>
+    <div class="right">
+      <button id="guideBtn" class="ghost">Teacher’s Guide</button>
+      <button id="bwBtn" class="bw-btn" aria-pressed="false" title="Black & White">Black & White</button>
+    </div>
+  </header>
+
+  <h1 class="brand center">Emoji Madness</h1>
+
+  <p id="task" class="task">
+    Task: Try to name each emoji as fast as you can. Tap to mark ✅.
+  </p>
+
+  <div class="timer-wrap">
+    <div class="timer-label">Time left</div>
+    <div id="countdown" class="timer">—</div>
+  </div>
+
+  <section class="controls">
+    <div class="group">
+      <button id="startBtn" class="primary">Go</button>
+      <button id="manualBtn" class="raised">Manual</button>
+      <span id="modeHint" class="hint">Auto: adds an emoji every 2s</span>
+    </div>
+  </section>
+
+  <main class="board-wrap">
+    <div id="board" class="board" role="grid" aria-label="Emoji grid"></div>
+  </main>
+</section>
+
+<!-- Teacher's Guide Modal -->
+<div id="guideModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="guideTitle">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h2 id="guideTitle">Teacher’s Guide</h2>
+      <button id="guideClose" class="ghost">✕</button>
+    </div>
+    <div class="modal-body">
+      <h3>Goal</h3>
+      <p>Build rapid recall: Students name each emoji aloud the moment it appears.</p>
+
+      <h3>Modes</h3>
+      <ul>
+        <li><strong>Go (Auto)</strong>: The grid auto-fills with one emoji every 2 seconds. Press <em>Go</em> anytime to restart from scratch.</li>
+        <li><strong>Manual</strong>: When switching in, the grid clears. Tap empty cells to reveal emojis at your pace.</li>
+        <li><strong>Black &amp; White</strong>: White screen, black outlines, colored emojis. Only title, task, grid, and the B&amp;W button remain visible.</li>
+      </ul>
+
+      <h3>Activities</h3>
+      <ul>
+        <li><strong>Rapid Naming</strong> (Elementary): name each emoji; tap again to show a green tick.</li>
+        <li><strong>Sentence Sprint</strong>: after the grid is full, build sentences from 3–5 emojis.</li>
+        <li><strong>Story Maker</strong> (Manual): reveal emojis one by one and create a short story.</li>
+        <li><strong>Categories</strong> (Intermediate): group revealed emojis (food, animals, transport, etc.).</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="foot-inner">
+    <span>Alma English</span> · <span>Emoji Madness</span> · <span>© 2025 All Rights Reserved</span>
+  </div>
+</footer>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
